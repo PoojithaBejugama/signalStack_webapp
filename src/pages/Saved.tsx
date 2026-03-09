@@ -14,14 +14,14 @@ export default function SavedPage() {
       <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }}>
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="font-display text-3xl text-foreground">Saved Articles</h1>
+            <h1 className="text-3xl font-extrabold text-foreground">Saved Articles</h1>
             <p className="mt-1 text-muted-foreground">{savedArticles.length} bookmarked items</p>
           </div>
-          <div className="flex gap-1 rounded-lg border border-border bg-card p-1">
-            <button onClick={() => setView("list")} className={`rounded-md p-1.5 transition-colors ${view === "list" ? "bg-lavender text-lavender-foreground" : "text-muted-foreground hover:text-foreground"}`}>
+          <div className="flex gap-1 rounded-xl border border-border bg-card p-1 shadow-card">
+            <button onClick={() => setView("list")} className={`rounded-lg p-2 transition-all duration-200 ${view === "list" ? "bg-sky-light text-primary" : "text-muted-foreground hover:text-foreground"}`}>
               <List className="h-4 w-4" />
             </button>
-            <button onClick={() => setView("grid")} className={`rounded-md p-1.5 transition-colors ${view === "grid" ? "bg-lavender text-lavender-foreground" : "text-muted-foreground hover:text-foreground"}`}>
+            <button onClick={() => setView("grid")} className={`rounded-lg p-2 transition-all duration-200 ${view === "grid" ? "bg-sky-light text-primary" : "text-muted-foreground hover:text-foreground"}`}>
               <LayoutGrid className="h-4 w-4" />
             </button>
           </div>
@@ -38,11 +38,13 @@ export default function SavedPage() {
             savedArticles.map((a, i) => (
               <motion.div key={a.id} initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: i * 0.05 }}>
                 <Link to={`/article/${a.id}`}>
-                  <div className="rounded-lg border border-border bg-card p-5 hover:shadow-md hover:border-primary/20 transition-all h-full">
-                    <span className="inline-flex rounded-full bg-lavender px-2.5 py-0.5 text-xs font-medium text-lavender-foreground">{a.category}</span>
-                    <h3 className="mt-2 font-display text-base font-medium text-foreground line-clamp-2">{a.title}</h3>
+                  <div className="rounded-2xl border border-border bg-card p-6 shadow-card hover:shadow-card-hover hover:border-primary/20 hover:-translate-y-0.5 transition-all duration-300 h-full">
+                    <span className={`inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+                      a.category === "AI Research" ? "bg-violet-light text-violet" : "bg-sky-light text-primary"
+                    }`}>{a.category}</span>
+                    <h3 className="mt-2 text-base font-bold text-foreground line-clamp-2">{a.title}</h3>
                     <p className="mt-2 text-sm text-muted-foreground line-clamp-3">{a.summary}</p>
-                    <div className="mt-3 text-xs text-muted-foreground">{a.source} · {a.readingTime} min</div>
+                    <div className="mt-3 text-xs text-muted-foreground font-medium">{a.source} · {a.readingTime} min</div>
                   </div>
                 </Link>
               </motion.div>
