@@ -49,9 +49,9 @@ export default function HomePage() {
     <div className="pb-16">
       {/* Hero Section */}
       <section className="relative overflow-hidden px-6 pt-8 pb-16">
-        <div className="absolute inset-0 bg-gradient-to-br from-sky-light via-background to-violet-light opacity-60" />
-        <div className="absolute top-20 right-10 w-72 h-72 bg-sky/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-10 left-10 w-56 h-56 bg-violet/10 rounded-full blur-3xl" />
+        <div className="absolute inset-0 bg-sky-light/40" />
+        <div className="absolute top-20 right-10 w-72 h-72 bg-sky/5 rounded-full blur-3xl" />
+        <div className="absolute bottom-10 left-10 w-56 h-56 bg-violet/5 rounded-full blur-3xl" />
 
         <div className="relative mx-auto max-w-6xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
