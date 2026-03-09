@@ -54,7 +54,7 @@ export default function ArticleDetailPage() {
               <ul className="space-y-2">
                 {article.keyTakeaways.map((t, i) => (
                   <li key={i} className="flex items-start gap-2.5 text-sm text-foreground">
-                    <span className="mt-1.5 h-2 w-2 rounded-full bg-gradient-to-br from-sky to-violet shrink-0" />
+                    <span className="mt-1.5 h-2 w-2 rounded-full bg-primary shrink-0" />
                     {t}
                   </li>
                 ))}
