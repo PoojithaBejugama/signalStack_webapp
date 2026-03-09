@@ -183,9 +183,9 @@ export default function HomePage() {
                 whileHover={{ scale: 1.05 }}
                 className="cursor-pointer"
               >
-                <div className={`rounded-2xl px-5 py-3 border transition-all duration-300 ${
+                 <div className={`rounded-2xl px-5 py-3 border transition-all duration-300 ${
                   i < 3
-                    ? "bg-gradient-to-r from-sky-light to-violet-light border-primary/20 shadow-card hover:shadow-card-hover"
+                    ? "bg-sky-light border-primary/20 shadow-card hover:shadow-card-hover"
                     : "bg-card border-border hover:border-primary/20 hover:shadow-card"
                 }`}>
                   <span className="text-sm font-bold text-foreground">{topic.name}</span>
