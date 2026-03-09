@@ -39,7 +39,7 @@ export default function TopicsPage() {
               </div>
               <div className="mt-3">
                 <div className="h-2 rounded-full bg-muted overflow-hidden">
-                  <div className="h-full rounded-full bg-gradient-to-r from-sky to-violet transition-all" style={{ width: `${topic.strength}%` }} />
+                  <div className="h-full rounded-full bg-primary transition-all" style={{ width: `${topic.strength}%` }} />
                 </div>
                 <span className="text-xs text-muted-foreground mt-1.5 block">{topic.strength}% match</span>
               </div>
