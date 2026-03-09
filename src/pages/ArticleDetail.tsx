@@ -85,7 +85,7 @@ export default function ArticleDetailPage() {
 
         <div className="space-y-4">
           <div className="rounded-2xl border border-border bg-card p-5 space-y-3 sticky top-24 shadow-card">
-            <button className="w-full flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-sky to-violet py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-sky/20 hover:shadow-xl transition-all duration-300">
+            <button className="w-full flex items-center justify-center gap-2 rounded-xl bg-primary py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/20 hover:shadow-xl transition-all duration-300">
               <Bookmark className="h-4 w-4" /> Save Article
             </button>
             <button className="w-full flex items-center justify-center gap-2 rounded-xl border border-border py-3 text-sm font-semibold text-foreground hover:bg-muted transition-colors">

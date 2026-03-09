@@ -57,7 +57,7 @@ export default function TopicsPage() {
           {contentPrefs.map((pref) => (
             <div key={pref.label} className="flex items-center justify-between rounded-2xl border border-border bg-card px-5 py-3.5 shadow-card">
               <span className="text-sm font-medium text-foreground">{pref.label}</span>
-              <div className={`h-6 w-11 rounded-full transition-colors cursor-pointer ${pref.enabled ? "bg-gradient-to-r from-sky to-violet" : "bg-muted"}`}>
+              <div className={`h-6 w-11 rounded-full transition-colors cursor-pointer ${pref.enabled ? "bg-primary" : "bg-muted"}`}>
                 <div className={`h-5 w-5 rounded-full bg-card shadow-md transition-transform mt-0.5 ${pref.enabled ? "translate-x-5 ml-0.5" : "translate-x-0.5"}`} />
               </div>
             </div>
