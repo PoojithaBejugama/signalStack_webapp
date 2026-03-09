@@ -31,12 +31,12 @@ const categoryIcons: Record<string, any> = {
   "Startups / Tech Industry": Newspaper,
 };
 
-const categoryGradients: Record<string, string> = {
-  "AI Research": "from-violet to-accent",
-  Cloud: "from-sky to-primary",
-  DevOps: "from-teal to-secondary",
-  "Backend Engineering": "from-mint to-teal",
-  "Startups / Tech Industry": "from-sky to-violet",
+const categoryColors: Record<string, string> = {
+  "AI Research": "bg-violet text-violet-foreground",
+  Cloud: "bg-sky text-sky-foreground",
+  DevOps: "bg-teal text-teal-foreground",
+  "Backend Engineering": "bg-mint text-mint-foreground",
+  "Startups / Tech Industry": "bg-accent text-accent-foreground",
 };
 
 export default function HomePage() {
