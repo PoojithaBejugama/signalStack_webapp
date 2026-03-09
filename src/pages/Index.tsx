@@ -237,7 +237,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {categories.map((cat, i) => {
               const Icon = categoryIcons[cat] || Code;
-              const gradient = categoryGradients[cat] || "from-sky to-violet";
+              const color = categoryColors[cat] || "bg-primary text-primary-foreground";
               return (
                 <motion.div
                   key={cat}
