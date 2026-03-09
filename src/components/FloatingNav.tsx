@@ -23,7 +23,7 @@ export function FloatingNav() {
       <div className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-3xl">
         <nav className="glass-nav rounded-2xl px-4 py-2.5 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2 shrink-0">
-            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-sky to-violet">
+            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary">
               <Zap className="h-4 w-4 text-primary-foreground" />
             </div>
             <span className="text-base font-bold text-foreground tracking-tight hidden sm:block">

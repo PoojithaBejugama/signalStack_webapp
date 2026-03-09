@@ -248,8 +248,8 @@ export default function HomePage() {
                 >
                   <Link to="/explore">
                     <div className="group rounded-2xl border border-border bg-card p-5 text-center transition-all duration-300 hover:shadow-card-hover">
-                      <div className={`mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br ${gradient} mb-3`}>
-                        <Icon className="h-6 w-6 text-primary-foreground" />
+                      <div className={`mx-auto flex h-12 w-12 items-center justify-center rounded-2xl ${color} mb-3`}>
+                        <Icon className="h-6 w-6" />
                       </div>
                       <span className="text-sm font-bold text-foreground">{cat}</span>
                       <p className="text-xs text-muted-foreground mt-1">
