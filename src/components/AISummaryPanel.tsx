@@ -17,9 +17,9 @@ export function AISummaryPanel({ article }: { article: Article }) {
   ];
 
   return (
-    <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-sky-light to-violet-light p-6 space-y-5">
+    <div className="rounded-2xl border border-primary/20 bg-sky-light p-6 space-y-5">
       <div className="flex items-center gap-2.5">
-        <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-sky to-violet">
+        <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary">
           <Sparkles className="h-4 w-4 text-primary-foreground" />
         </div>
         <h3 className="text-base font-bold text-foreground">AI Summary</h3>

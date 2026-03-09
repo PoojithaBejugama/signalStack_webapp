@@ -31,12 +31,12 @@ const categoryIcons: Record<string, any> = {
   "Startups / Tech Industry": Newspaper,
 };
 
-const categoryGradients: Record<string, string> = {
-  "AI Research": "from-violet to-accent",
-  Cloud: "from-sky to-primary",
-  DevOps: "from-teal to-secondary",
-  "Backend Engineering": "from-mint to-teal",
-  "Startups / Tech Industry": "from-sky to-violet",
+const categoryColors: Record<string, string> = {
+  "AI Research": "bg-violet text-violet-foreground",
+  Cloud: "bg-sky text-sky-foreground",
+  DevOps: "bg-teal text-teal-foreground",
+  "Backend Engineering": "bg-mint text-mint-foreground",
+  "Startups / Tech Industry": "bg-accent text-accent-foreground",
 };
 
 export default function HomePage() {
@@ -49,9 +49,9 @@ export default function HomePage() {
     <div className="pb-16">
       {/* Hero Section */}
       <section className="relative overflow-hidden px-6 pt-8 pb-16">
-        <div className="absolute inset-0 bg-gradient-to-br from-sky-light via-background to-violet-light opacity-60" />
-        <div className="absolute top-20 right-10 w-72 h-72 bg-sky/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-10 left-10 w-56 h-56 bg-violet/10 rounded-full blur-3xl" />
+        <div className="absolute inset-0 bg-sky-light/40" />
+        <div className="absolute top-20 right-10 w-72 h-72 bg-sky/5 rounded-full blur-3xl" />
+        <div className="absolute bottom-10 left-10 w-56 h-56 bg-violet/5 rounded-full blur-3xl" />
 
         <div className="relative mx-auto max-w-6xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -65,7 +65,7 @@ export default function HomePage() {
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.1]">
                 Stay ahead in{" "}
-                <span className="gradient-text">AI & Cloud</span>{" "}
+                <span className="text-primary">AI & Cloud</span>{" "}
                 engineering
               </h1>
               <p className="mt-5 text-lg text-muted-foreground max-w-lg leading-relaxed">
@@ -74,7 +74,7 @@ export default function HomePage() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
                   to="/explore"
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-sky to-violet px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-sky/25 hover:shadow-xl hover:shadow-sky/30 transition-all duration-300 hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-0.5"
                 >
                   Start Exploring <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -183,9 +183,9 @@ export default function HomePage() {
                 whileHover={{ scale: 1.05 }}
                 className="cursor-pointer"
               >
-                <div className={`rounded-2xl px-5 py-3 border transition-all duration-300 ${
+                 <div className={`rounded-2xl px-5 py-3 border transition-all duration-300 ${
                   i < 3
-                    ? "bg-gradient-to-r from-sky-light to-violet-light border-primary/20 shadow-card hover:shadow-card-hover"
+                    ? "bg-sky-light border-primary/20 shadow-card hover:shadow-card-hover"
                     : "bg-card border-border hover:border-primary/20 hover:shadow-card"
                 }`}>
                   <span className="text-sm font-bold text-foreground">{topic.name}</span>
@@ -237,7 +237,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {categories.map((cat, i) => {
               const Icon = categoryIcons[cat] || Code;
-              const gradient = categoryGradients[cat] || "from-sky to-violet";
+              const color = categoryColors[cat] || "bg-primary text-primary-foreground";
               return (
                 <motion.div
                   key={cat}
@@ -248,8 +248,8 @@ export default function HomePage() {
                 >
                   <Link to="/explore">
                     <div className="group rounded-2xl border border-border bg-card p-5 text-center transition-all duration-300 hover:shadow-card-hover">
-                      <div className={`mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br ${gradient} mb-3`}>
-                        <Icon className="h-6 w-6 text-primary-foreground" />
+                      <div className={`mx-auto flex h-12 w-12 items-center justify-center rounded-2xl ${color} mb-3`}>
+                        <Icon className="h-6 w-6" />
                       </div>
                       <span className="text-sm font-bold text-foreground">{cat}</span>
                       <p className="text-xs text-muted-foreground mt-1">

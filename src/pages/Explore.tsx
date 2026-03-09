@@ -51,7 +51,7 @@ export default function ExplorePage() {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(selectedCategory === cat ? null : cat)}
-                className={`rounded-xl px-4 py-2 text-xs font-semibold transition-all duration-200 ${selectedCategory === cat ? "bg-gradient-to-r from-sky to-violet text-primary-foreground shadow-lg shadow-sky/20" : "bg-card border border-border text-foreground hover:border-primary/30 hover:shadow-card"}`}
+                className={`rounded-xl px-4 py-2 text-xs font-semibold transition-all duration-200 ${selectedCategory === cat ? "bg-primary text-primary-foreground shadow-lg shadow-primary/20" : "bg-card border border-border text-foreground hover:border-primary/30 hover:shadow-card"}`}
               >
                 {cat}
               </button>
