@@ -65,7 +65,7 @@ export default function HomePage() {
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.1]">
                 Stay ahead in{" "}
-                <span className="gradient-text">AI & Cloud</span>{" "}
+                <span className="text-primary">AI & Cloud</span>{" "}
                 engineering
               </h1>
               <p className="mt-5 text-lg text-muted-foreground max-w-lg leading-relaxed">
