@@ -74,7 +74,7 @@ export default function HomePage() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link
                   to="/explore"
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-sky to-violet px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-sky/25 hover:shadow-xl hover:shadow-sky/30 transition-all duration-300 hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-0.5"
                 >
                   Start Exploring <ArrowRight className="h-4 w-4" />
                 </Link>
